@@ -6,4 +6,9 @@ Here is the relevant part of the projection matrix.
 
 Thus, the projection space depth g(z) is given by
 
+![5teNCy6PLA](https://user-images.githubusercontent.com/8186559/102538120-c325bb00-4060-11eb-98c4-fc2b3ba1a813.png)
+
+For reversed Z projection, 
+g(n)
+
 
