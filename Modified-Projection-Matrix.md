@@ -18,4 +18,5 @@ Solving, for A and B we get: A = 0 and B = n.
 
 Using this in the original matrix, we get the modified projection matrix
 
+![u0ob0ER3B9](https://user-images.githubusercontent.com/8186559/102539219-44318200-4062-11eb-8c85-09c69ebbacba.png)
 
