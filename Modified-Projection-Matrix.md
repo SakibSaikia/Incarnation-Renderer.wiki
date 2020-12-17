@@ -8,7 +8,12 @@ Thus, the projection space depth g(z) is given by
 
 ![5teNCy6PLA](https://user-images.githubusercontent.com/8186559/102538120-c325bb00-4060-11eb-98c4-fc2b3ba1a813.png)
 
-For reversed Z projection, 
-g(n)
+For reversed Z projection, where `n` is the near plane and `f` is the far plane
+
+![wjuR8QSbLf](https://user-images.githubusercontent.com/8186559/102538801-9f16a980-4061-11eb-8755-f26f6820a6bc.png)
+
+![RdXOKFzf2t](https://user-images.githubusercontent.com/8186559/102538851-b6559700-4061-11eb-8a8d-74afac06afba.png)
+
+Solving, for A and B we get: A = 0 and B = n.
 
 
