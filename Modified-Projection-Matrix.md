@@ -16,4 +16,6 @@ For reversed Z projection, where `n` is the near plane and `f` is the far plane
 
 Solving, for A and B we get: A = 0 and B = n.
 
+Using this in the original matrix, we get the modified projection matrix
+
 
