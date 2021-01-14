@@ -6,3 +6,4 @@
 * D3D12 Texture Spec - [https://docs.microsoft.com/en-us/windows/uwp/graphics-concepts/introduction-to-textures](https://docs.microsoft.com/en-us/windows/uwp/graphics-concepts/introduction-to-textures)
 
 ![image](https://user-images.githubusercontent.com/8186559/103322518-0da91f00-49f3-11eb-98e4-ddb90ace9e8a.png)
+* Computing diffuse irradiance at runtime using SH - [https://www.gamedev.net/forums/topic/671562-spherical-harmonics-cubemap/](https://www.gamedev.net/forums/topic/671562-spherical-harmonics-cubemap/)
