@@ -9,3 +9,4 @@
 * Computing diffuse irradiance at runtime using SH - [https://www.gamedev.net/forums/topic/671562-spherical-harmonics-cubemap/](https://www.gamedev.net/forums/topic/671562-spherical-harmonics-cubemap/)
 * SH-HLSL library - [https://github.com/sebh/HLSL-Spherical-Harmonics](https://github.com/sebh/HLSL-Spherical-Harmonics)
 * In-Depth: Spherical Harmonic Lighting - [https://www.gamasutra.com/view/news/128550/InDepth_Spherical_Harmonic_Lighting.php](https://www.gamasutra.com/view/news/128550/InDepth_Spherical_Harmonic_Lighting.php)
+* Parallel reduction with Wave Intrinsics for computing SH coefficients - [https://gpuopen.com/wp-content/uploads/2017/07/GDC2017-Wave-Programming-D3D12-Vulkan.pdf](https://gpuopen.com/wp-content/uploads/2017/07/GDC2017-Wave-Programming-D3D12-Vulkan.pdf)
