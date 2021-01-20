@@ -1,0 +1,1 @@
+* SRGB Back buffers Howto - [https://docs.microsoft.com/en-us/windows/win32/direct3ddxgi/converting-data-color-space](https://docs.microsoft.com/en-us/windows/win32/direct3ddxgi/converting-data-color-space)
