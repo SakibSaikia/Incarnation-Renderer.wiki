@@ -14,3 +14,4 @@
 * Parallel reduction with Wave Intrinsics for computing SH coefficients - [https://gpuopen.com/wp-content/uploads/2017/07/GDC2017-Wave-Programming-D3D12-Vulkan.pdf](https://gpuopen.com/wp-content/uploads/2017/07/GDC2017-Wave-Programming-D3D12-Vulkan.pdf)
 * Split Sum Approximation discussion on Gamedev.net [https://www.gamedev.net/forums/topic/707121-pbr-split-sum-approximation/5427576/?page=1](https://www.gamedev.net/forums/topic/707121-pbr-split-sum-approximation/5427576/?page=1)
 * Specular IBL - [https://learnopengl.com/PBR/IBL/Specular-IBL](https://learnopengl.com/PBR/IBL/Specular-IBL) 
+* Image Based Lighting - [https://chetanjags.wordpress.com/2015/08/26/image-based-lighting/](https://chetanjags.wordpress.com/2015/08/26/image-based-lighting/)
