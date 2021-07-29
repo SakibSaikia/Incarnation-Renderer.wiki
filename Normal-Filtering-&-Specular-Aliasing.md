@@ -8,3 +8,5 @@ The sharpness of the resulting vMF is converted back to roughness which is store
 https://blog.selfshadow.com/publications/s2013-shading-course/rad/s2013_pbs_rad_notes.pdf
 
 Karis suggests a further improvement to the above where instead of a vMF fitted to the averaged normal (which doesn't have any physical basis), we instead generate a vMF NDF for each source texel, filter/convolve in vMF form, and then transform the result back to normal and roughness. In addition to convolution being more physically accurate than averaging, this also lets roughness modify the normal map as it does for normals modifying the roughness map. Karis also suggests mentions an errata on MJPs course notes. https://graphicrants.blogspot.com/2018/05/normal-map-filtering-using-vmf-part-3.html
+
+Karis also shows us how to calculate a proper vMF fit for a NDF. https://graphicrants.blogspot.com/2018/05/von-mises-fisher-part-2.html
