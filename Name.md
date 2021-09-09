@@ -1,1 +1,0 @@
-Incarnation Rendering Engine (IRE)
