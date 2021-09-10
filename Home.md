@@ -1,1 +1,1 @@
-Welcome to the demo-d3d12 wiki!
+Welcome to the Incarnation Renderer wiki!
