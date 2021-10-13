@@ -12,6 +12,7 @@
 * [Spherical Harmonics Appendix](https://github.com/SakibSaikia/demo-d3d12/files/5832459/appendixB.pdf)
 * In-Depth: Spherical Harmonic Lighting - [https://www.gamasutra.com/view/news/128550/InDepth_Spherical_Harmonic_Lighting.php](https://www.gamasutra.com/view/news/128550/InDepth_Spherical_Harmonic_Lighting.php)
 * Parallel reduction with Wave Intrinsics for computing SH coefficients - [https://gpuopen.com/wp-content/uploads/2017/07/GDC2017-Wave-Programming-D3D12-Vulkan.pdf](https://gpuopen.com/wp-content/uploads/2017/07/GDC2017-Wave-Programming-D3D12-Vulkan.pdf)
+* Stupid SH - [http://www.ppsloan.org/publications/StupidSH36.pdf](http://www.ppsloan.org/publications/StupidSH36.pdf)
 * Split Sum Approximation discussion on Gamedev.net [https://www.gamedev.net/forums/topic/707121-pbr-split-sum-approximation/5427576/?page=1](https://www.gamedev.net/forums/topic/707121-pbr-split-sum-approximation/5427576/?page=1)
 * Specular IBL - [https://learnopengl.com/PBR/IBL/Specular-IBL](https://learnopengl.com/PBR/IBL/Specular-IBL) 
 * Image Based Lighting - [https://chetanjags.wordpress.com/2015/08/26/image-based-lighting/](https://chetanjags.wordpress.com/2015/08/26/image-based-lighting/)
