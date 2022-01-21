@@ -1,6 +1,6 @@
 * [Mathematical Foundations of Monte Carlo Methods](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/monte-carlo-methods-mathematical-foundations?url=mathematics-physics-for-computer-graphics/monte-carlo-methods-mathematical-foundations)
 * [Global Illumination and Path Tracing](https://www.scratchapixel.com/lessons/3d-basic-rendering/global-illumination-path-tracing/global-illumination-path-tracing-practical-implementation)
 
-== Depth of Field ==
+### Depth of Field
 * https://www.slideshare.net/DICEStudio/five-rendering-ideas-from-battlefield-3-need-for-speed-the-run
 * https://www.shadertoy.com/view/Xd33Ds#
