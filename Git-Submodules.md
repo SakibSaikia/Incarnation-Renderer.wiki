@@ -1,0 +1,1 @@
+Use `git submodule add https://github.com/microsoft/DirectX-Debugging-Tools.git ext/DRED` to add the remote repo to the path `DRED` inside the `ext` directory.
