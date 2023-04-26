@@ -1,5 +1,6 @@
 * HDRI Samples - [https://hdrihaven.com/](https://hdrihaven.com/)
 * Converting from sphere maps to cube maps - [http://paulbourke.net/panorama/cubemaps/#3](http://paulbourke.net/panorama/cubemaps/#3)
+* Latlong HDR formats and conversion - [https://vgl.ict.usc.edu/Data/HighResProbes/](https://vgl.ict.usc.edu/Data/HighResProbes/)
 * Describing cubemaps in D3D - [https://apprize.best/game/3d/18.html](https://apprize.best/game/3d/18.html)
 * Cubemap Filtering - [cmft](https://github.com/dariomanesku/cmft)
 * Sebastien Lagarde's blog on pre-filtered cubemaps - [https://seblagarde.wordpress.com/2012/06/10/amd-cubemapgen-for-physically-based-rendering/](https://seblagarde.wordpress.com/2012/06/10/amd-cubemapgen-for-physically-based-rendering)
