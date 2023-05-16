@@ -4,3 +4,4 @@
 * [Spatial Hashing - Video](https://www.nvidia.com/en-us/on-demand/session/gtcspring22-s41194/)
 * [SVGF](https://research.nvidia.com/publication/2017-07_spatiotemporal-variance-guided-filtering-real-time-reconstruction-path-traced)
 * [Surfel GI](https://media.contentapi.ea.com/content/dam/ea/seed/presentations/seed-siggraph21-surfel-gi.pdf)
+* [Stochastic All The Things](https://www.ea.com/seed/news/seed-dd18-presentation-slides-raytracing)
