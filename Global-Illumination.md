@@ -7,3 +7,4 @@
 * [Stochastic All The Things](https://www.ea.com/seed/news/seed-dd18-presentation-slides-raytracing)
 * [HBIL / Bent Normals / Sky Occlusion](https://github.com/Patapom/GodComplex/blob/master/Tests/TestHBIL/2018%20Mayaux%20-%20Horizon-Based%20Indirect%20Lighting%20(HBIL).pdf)
 * [HBAO](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.214.6686&rep=rep1&type=pdf)
+* [GTAO](https://www.activision.com/cdn/research/Practical_Real_Time_Strategies_for_Accurate_Indirect_Occlusion_NEW%20VERSION_COLOR.pdf)
