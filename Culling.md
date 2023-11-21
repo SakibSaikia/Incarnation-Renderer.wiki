@@ -7,3 +7,5 @@
 2. Perform culling at the meshlet level, and append to culled list buffer for indirect execution.
 3. Visibility pass on all meshlets that pass culling. Rasterize and output primitive id/triangle id to visbuffer.
 4. GBuffer pass using vis buffer as usual.
+
+https://developer.nvidia.com/blog/introduction-turing-mesh-shaders/
