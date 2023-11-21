@@ -4,7 +4,7 @@
 
 ## Mesh Shader Pipeline
 1. Convert mesh to meshlet on load and save in content cache. Each meshlet has reference to the primitive.
-2. Perform culling at the meshlet level, and append to culled list buffer for indirect execution.
+2. Perform culling at the meshlet level, and append to culled list buffer for indirect execution. NOTE: We can also use a task shader for culling.
 3. Visibility pass on all meshlets that pass culling. Rasterize and output primitive id/triangle id to visbuffer.
 4. GBuffer pass using vis buffer as usual.
 
