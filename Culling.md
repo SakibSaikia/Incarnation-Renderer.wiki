@@ -9,4 +9,5 @@
 4. GBuffer pass using vis buffer as usual.
 
 https://developer.nvidia.com/blog/introduction-turing-mesh-shaders/
+
 Example of meshlet being used with visbuffer: https://github.com/microsoft/Xbox-GDK-Samples/blob/main/Samples/Graphics/VisibilityBuffer/VisibilityBuffer/readme_en-us.md
